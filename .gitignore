@@ -1,2 +1,4 @@
 build/
 CMakeLists.txt
+*.tgz
+scipoptsuite-10.1.0*/
